@@ -1,0 +1,5 @@
+version: 0.8.0
+tag: 0.8.0
+source: cloudposse/terraform-aws-iam-policy-document-aggregator
+registry: https://registry.terraform.io/modules/cloudposse/iam-policy-document-aggregator/aws/0.8.0
+note: upstream repo is archived/deprecated; use cloudposse/iam-policy/aws instead
